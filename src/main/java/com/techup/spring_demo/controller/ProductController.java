@@ -1,6 +1,10 @@
-package com.techup.spring_demo;
+package com.techup.spring_demo.controller;
 
 import org.springframework.web.bind.annotation.*;
+
+import com.techup.spring_demo.entity.Product;
+import com.techup.spring_demo.repository.ProductRepository;
+
 import java.util.List;
 
 @RestController
